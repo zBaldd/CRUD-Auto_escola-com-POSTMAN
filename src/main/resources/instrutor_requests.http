@@ -1,0 +1,21 @@
+### Cadastro de Novo Instrutor (POST)
+
+POST http://localhost:8080/instrutores
+Content-Type: application/json
+
+{
+  "nome": "Professor Alberto",
+  "email": "alberto.instrutor@autoescola.com",
+  "telefone": "11987654321",
+  "registroGeral": "123456789",
+  "especialidade": "MOTO",
+  "endereco": {
+    "logradouro": "Rua das Aulas",
+    "numero": "100",
+    "complemento": "Sala 101",
+    "bairro": "Vila Carro",
+    "cidade": "Sao Paulo",
+    "uf": "SP",
+    "cep": "01234567"
+  }
+}

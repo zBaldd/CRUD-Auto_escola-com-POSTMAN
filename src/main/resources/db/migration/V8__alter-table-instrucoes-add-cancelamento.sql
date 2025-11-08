@@ -1,0 +1,5 @@
+
+ALTER TABLE instrucoes ADD COLUMN motivo_cancelamento VARCHAR(255) DEFAULT NULL;
+
+
+ALTER TABLE instrucoes ADD COLUMN ativo TINYINT(1) DEFAULT 1;
